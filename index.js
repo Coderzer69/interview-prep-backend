@@ -8,7 +8,7 @@ import buildPrompt from "./prompt.js";
 
 const app = express();
 
-const FRONTEND_URL = "https://interview-prep-seven-jade.vercel.app/";
+const FRONTEND_URL = "https://interview-prep-seven-jade.vercel.app";
 
 app.use(
   cors({
