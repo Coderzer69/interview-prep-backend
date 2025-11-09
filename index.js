@@ -12,7 +12,7 @@ const FRONTEND_URL = "https://interview-prep-inky-alpha.vercel.app";
 
 app.use(
   cors({
-    origin: FRONTEND_URL || "http://localhost:5173",
+    origin: [FRONTEND_URL, "http://localhost:5173"],
     methods: ["POST", "OPTIONS"],
     allowedHeaders: ["Content-Type"],
   })
